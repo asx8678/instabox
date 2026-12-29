@@ -1,0 +1,8 @@
+# Local Pi and Jev runtime state
+/.pi/
+/.jev-fabric-native/
+.DS_Store
+
+# Independent reference checkouts
+/pi-fabric/
+/reflex/
