@@ -1,0 +1,32 @@
+{
+  "name": "pi-instabox",
+  "version": "0.1.1",
+  "description": "Build and manage versioned InstaBox VM snapshots directly from Pi or Pi Fabric",
+  "type": "module",
+  "private": true,
+  "keywords": [
+    "pi-package"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "proof": "node proof.mjs",
+    "test:jobs": "node --test test/jobs.test.js test/guard.test.js test/rpc.test.js",
+    "test:host": "node test/host.mjs",
+    "test:cli": "node test/cli.mjs",
+    "test:fabric": "node test/fabric.mjs",
+    "test:delegate": "node test/delegate.mjs",
+    "test:communication": "node test/communication.mjs"
+  },
+  "devDependencies": {
+    "gdp-wired": "0.75.1",
+    "pyodide": "0.29.3"
+  }
+}

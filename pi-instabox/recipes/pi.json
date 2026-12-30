@@ -1,0 +1,6 @@
+{
+  "base": "agent-browser",
+  "node": "24.24.0",
+  "pi": "1.12.0",
+  "packages": []
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1, "name": "daily", "revision": 1,
+  "recipe": "fabric", "snapshotId": "sn_fixture", "imageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "roles": {
+    "main": { "model": "fixture/main-v1", "limit": 1 },
+    "implementer": { "model": "fixture/implementer-v1", "limit": 1 },
+    "worker": { "limit": 0 },
+    "verifier": { "model": "fixture/verifier-v1", "limit": 1 }
+  },
+  "providerLimits": { "fixture": { "totalJobs": null } },
+  "maxChildren": 2, "fallback": "none", "verification": "independent",
+  "lifetimeMinutes": 120, "retrievalMinutes": 30, "repairPasses": 0
+}

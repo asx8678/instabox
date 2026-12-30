@@ -1,0 +1,13 @@
+{
+  "version": 1, "name": "connected", "revision": 1,
+  "recipe": "fabric", "snapshotId": "sn_fixture", "imageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "roles": {
+    "main": { "model": "openai-codex/gpt-6.3-astra", "limit": 1 },
+    "implementer": { "model": "openai-codex/gpt-6.3-astra", "limit": 1 },
+    "worker": { "limit": 0 },
+    "verifier": { "model": "openai-codex/gpt-6.2-astra", "limit": 1 }
+  },
+  "providerLimits": { "openai-codex": { "totalJobs": null } },
+  "maxChildren": 2, "fallback": "none", "verification": "independent",
+  "lifetimeMinutes": 120, "retrievalMinutes": 30, "repairPasses": 0
+}
